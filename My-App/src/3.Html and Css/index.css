@@ -1,0 +1,37 @@
+.App{
+  height: 100vh;
+  width: 100vw;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.App form{
+  height: 300px;
+  width: 300px;
+  border: 1px solid red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background: white;
+}
+
+.App input{
+  padding: 10px;
+  width: 80%;
+  margin: 10px;
+}
+.App button{
+  padding: 10px;
+  background: red;
+  color: white;
+  width: 150px;
+  border: none;
+  cursor: pointer;
+}
+
+.App button:hover{
+  background-color: green;
+}
